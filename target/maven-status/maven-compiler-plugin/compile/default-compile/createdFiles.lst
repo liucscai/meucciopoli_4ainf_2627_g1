@@ -1,0 +1,15 @@
+com\mycompany\mainmonopoly\Giocatore.class
+com\mycompany\mainmonopoly\CartaSpeciale$TipoEffetto.class
+com\mycompany\mainmonopoly\MainMonopoly.class
+com\mycompany\mainmonopoly\TabelloneDati.class
+com\mycompany\mainmonopoly\GestoreTurni.class
+com\mycompany\mainmonopoly\CartaSpeciale.class
+com\mycompany\mainmonopoly\GraficaDadi.class
+com\mycompany\mainmonopoly\FinestraCarte$PannelloSingolaCarta.class
+com\mycompany\mainmonopoly\CartaSpeciale$TipoMazzo.class
+com\mycompany\mainmonopoly\MazzoCarteSpeciali.class
+com\mycompany\mainmonopoly\CartaProprieta$TipoCarta.class
+com\mycompany\mainmonopoly\PannelloTabellone.class
+com\mycompany\mainmonopoly\FinestraCarte.class
+com\mycompany\mainmonopoly\CartaProprieta.class
+com\mycompany\mainmonopoly\Casella.class
