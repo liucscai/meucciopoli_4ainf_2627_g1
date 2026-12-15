@@ -37,5 +37,10 @@ public class Player {
         System.out.println("Non puoi acquistare altre propieta!");
         return false;
     }
+    public void lanciaDadi(Player giocatore)
+    {
+        Dadi dadi = new Dadi();
+        dadi.lancioDadi(giocatore);
+    }
 
 }
